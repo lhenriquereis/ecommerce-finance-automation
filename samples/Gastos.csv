@@ -1,0 +1,23 @@
+﻿Data;Produto / Descrição;Valor (R$);Pago por;Mês;;;;;;;;;Categoria;Origem;Situação;Impacto caixa;ID lançamento;Precisão;Criado em
+15/01/2026;Inventory purchase;894,00;Sócio A;2026-01;;;;;;;;;Mercadorias;Manual;Pago;Sim;M-demo-000000000002;Individual;2026-11-01T12:00:00Z
+15/01/2026;Packaging supplies;136,00;Sócio B;2026-01;;;;;;;;;Embalagens;Manual;Pago;Sim;M-demo-000000000003;Individual;2026-11-01T12:00:00Z
+15/02/2026;Inventory purchase;988,00;Sócio A;2026-02;;;;;;;;;Mercadorias;Manual;Pago;Sim;M-demo-000000000006;Individual;2026-11-01T12:00:00Z
+15/02/2026;Packaging supplies;152,00;Sócio B;2026-02;;;;;;;;;Embalagens;Manual;Pago;Sim;M-demo-000000000007;Individual;2026-11-01T12:00:00Z
+15/03/2026;Inventory purchase;1082,00;Sócio A;2026-03;;;;;;;;;Mercadorias;Manual;Pago;Sim;M-demo-000000000010;Individual;2026-11-01T12:00:00Z
+15/03/2026;Packaging supplies;168,00;Sócio B;2026-03;;;;;;;;;Embalagens;Manual;Pago;Sim;M-demo-000000000011;Individual;2026-11-01T12:00:00Z
+15/04/2026;Inventory purchase;1176,00;Sócio A;2026-04;;;;;;;;;Mercadorias;Manual;Pago;Sim;M-demo-000000000014;Individual;2026-11-01T12:00:00Z
+15/04/2026;Packaging supplies;184,00;Sócio B;2026-04;;;;;;;;;Embalagens;Manual;Pago;Sim;M-demo-000000000015;Individual;2026-11-01T12:00:00Z
+15/05/2026;Inventory purchase;1270,00;Sócio A;2026-05;;;;;;;;;Mercadorias;Manual;Pago;Sim;M-demo-000000000018;Individual;2026-11-01T12:00:00Z
+15/05/2026;Packaging supplies;200,00;Sócio B;2026-05;;;;;;;;;Embalagens;Manual;Pago;Sim;M-demo-000000000019;Individual;2026-11-01T12:00:00Z
+15/06/2026;Inventory purchase;1364,00;Sócio A;2026-06;;;;;;;;;Mercadorias;Manual;Pago;Sim;M-demo-000000000022;Individual;2026-11-01T12:00:00Z
+15/06/2026;Packaging supplies;216,00;Sócio B;2026-06;;;;;;;;;Embalagens;Manual;Pago;Sim;M-demo-000000000023;Individual;2026-11-01T12:00:00Z
+15/07/2026;Inventory purchase;1458,00;Sócio A;2026-07;;;;;;;;;Mercadorias;Manual;Pago;Sim;M-demo-000000000026;Individual;2026-11-01T12:00:00Z
+15/07/2026;Packaging supplies;232,00;Sócio B;2026-07;;;;;;;;;Embalagens;Manual;Pago;Sim;M-demo-000000000027;Individual;2026-11-01T12:00:00Z
+15/08/2026;Inventory purchase;1552,00;Sócio A;2026-08;;;;;;;;;Mercadorias;Manual;Pago;Sim;M-demo-000000000030;Individual;2026-11-01T12:00:00Z
+15/08/2026;Packaging supplies;248,00;Sócio B;2026-08;;;;;;;;;Embalagens;Manual;Pago;Sim;M-demo-000000000031;Individual;2026-11-01T12:00:00Z
+15/09/2026;Inventory purchase;1646,00;Sócio A;2026-09;;;;;;;;;Mercadorias;Manual;Pago;Sim;M-demo-000000000034;Individual;2026-11-01T12:00:00Z
+15/09/2026;Packaging supplies;264,00;Sócio B;2026-09;;;;;;;;;Embalagens;Manual;Pago;Sim;M-demo-000000000035;Individual;2026-11-01T12:00:00Z
+15/10/2026;Inventory purchase;1740,00;Sócio A;2026-10;;;;;;;;;Mercadorias;Manual;Pago;Sim;M-demo-000000000038;Individual;2026-11-01T12:00:00Z
+15/10/2026;Packaging supplies;280,00;Sócio B;2026-10;;;;;;;;;Embalagens;Manual;Pago;Sim;M-demo-000000000039;Individual;2026-11-01T12:00:00Z
+15/11/2026;Inventory purchase;1834,00;Sócio A;2026-11;;;;;;;;;Mercadorias;Manual;Pago;Sim;M-demo-000000000042;Individual;2026-11-01T12:00:00Z
+15/11/2026;Packaging supplies;296,00;Sócio B;2026-11;;;;;;;;;Embalagens;Manual;Pago;Sim;M-demo-000000000043;Individual;2026-11-01T12:00:00Z
